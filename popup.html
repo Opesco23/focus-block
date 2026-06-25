@@ -1,41 +1,50 @@
 <!doctype html>
 <html lang="en">
-
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport"
-            content="width=device-width,initial-scale=1" />
-        <title>Focus Block</title>
-        <link rel="stylesheet" href="popup.css" />
-    </head>
-
-    <body>
-        <div class="container">
-            <header class="header">
-                <h1>Focus Block</h1>
-            </header>
-            <main>
-                <div id="timer" class="timer">25:00</div>
-                <div class="controls">
-                    <button id="startBtn"
-                        class="btn primary">Start</button>
-                    <button id="pauseBtn" class="btn"
-                        disabled>Pause</button>
-                    <button id="resetBtn" class="btn"
-                        disabled>Reset</button>
-                </div>
-                <section class="blocklist">
-                    <div class="add">
-                        <input id="siteInput" type="text"
-                            placeholder="example.com or https://..." />
-                        <button id="addBtn"
-                            class="btn">Add</button>
-                    </div>
-                    <ul id="sitesList" class="sites"></ul>
-                </section>
-            </main>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Focus Block</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Focus Block</h1>
+      <span id="blockStatus" class="status idle">Idle</span>
+    </header>
+    <main>
+      <div id="timer" class="timer">25:00</div>
+      <div class="duration-row">
+        <label for="durationSelect">Duration</label>
+        <select id="durationSelect">
+          <option value="5">5 min</option>
+          <option value="10">10 min</option>
+          <option value="15">15 min</option>
+          <option value="25" selected>25 min</option>
+          <option value="30">30 min</option>
+          <option value="45">45 min</option>
+          <option value="60">60 min</option>
+          <option value="90">90 min</option>
+        </select>
+      </div>
+      <div class="controls">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="pauseBtn" class="btn" disabled>Pause</button>
+        <button id="resetBtn" class="btn" disabled>Reset</button>
+      </div>
+      <section class="blocklist">
+        <div class="blocklist-header">
+          <h2>Blocked Sites</h2>
+          <button id="clearAllBtn" class="btn danger">Clear All</button>
         </div>
-        <script src="popup.js"></script>
-    </body>
-
+        <div class="add">
+          <input id="siteInput" type="text" placeholder="example.com or https://..." />
+          <button id="addBtn" class="btn">Add</button>
+        </div>
+        <ul id="sitesList" class="sites"></ul>
+      </section>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
 </html>

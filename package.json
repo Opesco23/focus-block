@@ -1,0 +1,16 @@
+{
+  "name": "focus-block",
+  "version": "2.0.0",
+  "description": "Pomodoro-style focus timer that blocks distracting websites during active sessions.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/functions.test.js",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  }
+}
